@@ -42,6 +42,13 @@ nav {
   font-weight: bold;
   font-size: 20px;
   border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.logo:hover {
+  background: linear-gradient(45deg, #374fe9da, #020636);
+  transform: scale(1.1);
 }
 .logo-texte {
   font-size: 18px;
@@ -199,6 +206,11 @@ nav i {
   margin-right: 10px;
   position: relative;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.hero-img:hover {
+  transform: scale(1.09);
 }
 .floteur {
   position: absolute;
@@ -262,6 +274,12 @@ nav i {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   color: #0b1b1e;
   padding: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.propos-card:hover {
+  background-color: #ffffff;
+  transform: scale(1.09);
 }
 .propos-card span {
   font-size: 18px;
@@ -303,10 +321,13 @@ nav i {
   flex-direction: column;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   transition: all 0.2s ease;
+  cursor: pointer;
 }
 
 .project-card:hover {
-  border-color: #ccc;
+  border-color: #bcc3fc;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: scale(1.05);
 }
 
 .project-card img {
@@ -439,6 +460,19 @@ footer {
   margin-top: 30px;
   box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
   border-radius: 9px;
+}
+.animation {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 5px;
+}
+.animation-circle {
+  width: 14px;
+  height: 14px;
+  background-color: #1937e15d;
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
 }
 @media (max-width: 768px) {
   nav i {
